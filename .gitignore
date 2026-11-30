@@ -6,3 +6,7 @@ __pycache__/
 # Local MCP authorization and machine-specific settings
 .env.mcp.local
 .mcp-gateway/
+
+# Local working files and generated reports
+/.work/
+/outputs/
